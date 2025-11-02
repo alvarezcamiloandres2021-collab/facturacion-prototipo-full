@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Facturación Prototipo</title>
+  <link rel='stylesheet' href='styles.css'>
+</head>
+<body>
+  <h1>🧾 Facturación Prototipo</h1>
+
+  <section id='login-section'>
+    <h2>Iniciar Sesión</h2>
+    <input type='text' id='username' placeholder='Usuario'><br>
+    <input type='password' id='password' placeholder='Contraseña'><br>
+    <button id='login-btn'>Entrar</button>
+    <p id='login-message'></p>
+  </section>
+
+  <section id='admin-section' style='display:none'>
+    <h2>Panel del Administrador</h2>
+    <button onclick='logout()'>Cerrar sesión</button>
+    <h3>Gestión de Productos</h3>
+    <input type='text' id='prod-name' placeholder='Nombre'>
+    <input type='number' id='prod-price' placeholder='Precio'>
+    <button onclick='addProduct()'>Agregar Producto</button>
+    <ul id='product-list'></ul>
+  </section>
+
+  <section id='cashier-section' style='display:none'>
+    <h2>Panel del Cajero</h2>
+    <button onclick='logout()'>Cerrar sesión</button>
+    <h3>Registrar Venta</h3>
+    <textarea id='sale-items' placeholder='[{"nombre":"Producto 1","cantidad":2}]'></textarea><br>
+    <input type='number' id='sale-total' placeholder='Total'>
+    <button onclick='registerSale()'>Registrar Venta</button>
+    <p id='sale-message'></p>
+  </section>
+
+  <script src='app.js'></script>
+</body>
+</html>
